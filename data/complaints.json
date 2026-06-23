@@ -1,0 +1,45 @@
+[
+  {
+    "id": "bms-1782226792036-632",
+    "serialNumber": "001467",
+    "customerName": "Test Hospital (Updated)",
+    "customerAddress": "Test Street 123",
+    "customerDepartment": "Bio-Med Lab",
+    "customerTel": "0300-1234567",
+    "deliveryDateAfterService": "2026-06-25",
+    "equipmentType": "Ventilator",
+    "equipmentModel": "V500",
+    "equipmentSerial": "V-12345",
+    "equipmentMake": "Drager",
+    "equipmentWarrantyPeriod": "2 Years",
+    "complaintProblem": "Does not power on, red alarm indicator is on.",
+    "workDone": "Replaced faulty fuse in power entry module, cleaned intake fan, performed output flow rate calibration.",
+    "causesOfProblem": "Power surge in facility grid caused power entry fuse blow out.",
+    "spareParts": [
+      {
+        "name": "Power Fuse 5A",
+        "quantity": 2,
+        "serialNo": "FUSE-5A-99",
+        "price": 250
+      },
+      {
+        "name": "Intake Filter Mesh",
+        "quantity": 1,
+        "serialNo": "FILT-M500",
+        "price": 1200
+      }
+    ],
+    "labourTime": "1.5 Hours",
+    "serviceCharges": 2500,
+    "partsCharges": 1700,
+    "totalCharges": 4200,
+    "warrantyStartsOn": "2026-06-25",
+    "warrantyExpiresOn": "2026-09-25",
+    "acknowledgmentName": "Dr. Sarah",
+    "engineerName": "Tech Mike",
+    "biomedicalName": "Engr. David",
+    "status": "In Progress",
+    "createdAt": "2026-06-23T14:59:52.033Z",
+    "updatedAt": "2026-06-23T15:00:17.348Z"
+  }
+]
